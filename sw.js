@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bella-index-DU99dj1d';
+const CACHE_NAME = 'bella-index-DBaq9k6Y';
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
